@@ -1,0 +1,4 @@
+[submodule "ext/dramsim3/DRAMsim3"]
+	path = ext/dramsim3/DRAMsim3
+	url = https://github.com/tcris1711-ux/Dramsim3.git
+	branch = kienpham1607/synthetic-workloads
